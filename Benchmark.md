@@ -4,7 +4,7 @@ Plusieurs acteurs sont présents sur le marché de la gestion du stationnement a
 ***
 
 # Comparatif
-
+![](https://github.com/FabienEDET/ParkOut/blob/master/project_resources/Benchmark/Benchmark.png)
 
 ***
 
