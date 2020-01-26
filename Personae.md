@@ -1,1 +1,1 @@
-JC
+![](https://github.com/FabolousFab/ParkOut/blob/master/project_resources/persona/Persona%20JC.png)
